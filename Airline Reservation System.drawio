@@ -1,0 +1,195 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="RNaxW1ov1HIhgbgqCPWe">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Customer" vertex="1">
+          <mxGeometry height="1200" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Airline Reservation System" vertex="1">
+          <mxGeometry height="1200" width="206" x="343" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-3" parent="HeeZwv-yL8jEn3bUjrMX-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="166" width="10" x="98" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-4" parent="HeeZwv-yL8jEn3bUjrMX-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="790" width="10" x="98" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Flight Database" vertex="1">
+          <mxGeometry height="1200" width="150" x="611" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-6" parent="HeeZwv-yL8jEn3bUjrMX-5" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-7" parent="HeeZwv-yL8jEn3bUjrMX-5" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="70" y="731" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Booking Service" vertex="1">
+          <mxGeometry height="1200" width="150" x="811" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-9" parent="HeeZwv-yL8jEn3bUjrMX-8" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="468" width="10" x="70" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Payment Gateway" vertex="1">
+          <mxGeometry height="1200" width="150" x="1017" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-11" parent="HeeZwv-yL8jEn3bUjrMX-10" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="70" y="627" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="E-Ticket Service" vertex="1">
+          <mxGeometry height="1200" width="150" x="1217" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-13" parent="HeeZwv-yL8jEn3bUjrMX-12" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="887" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-14" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Notification Service" vertex="1">
+          <mxGeometry height="1200" width="157" x="1417" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-15" parent="HeeZwv-yL8jEn3bUjrMX-14" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="74" y="991" as="geometry" />
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-16" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-3" value="Search flights (source, destination, date)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="279" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-17" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-6" value="Request available flights">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="577" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-18" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-3" value="Flight options">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="578" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-19" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-1" value="Display available flight options">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-20" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-4" value="Select flight">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="279" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-21" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-9" value="Create booking request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="677" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-22" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-1" value="Request passenger details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-23" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-9" value="Enter passenger details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="497" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-24" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-1" value="Show booking summary">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="543" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-25" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-9" value="Confirm booking &amp; make payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="497" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-26" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-11" value="Process payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="647" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-27" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-9" value="Payment successful">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1001" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-28" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-7" value="Reserve seat">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="796" y="751" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-29" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-9" value="Seat reserved">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="795" y="803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-30" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-4" value="Booking confirmed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="678" y="855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-31" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-13" value="Generate e-ticket">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="880" y="907" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-32" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-13" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-4" value="E-ticket generated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="881" y="959" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-33" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-15" value="Send e-ticket to customer">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="981" y="1011" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-34" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-15" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-1" value="E-ticket (Email/SMS)">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="805" y="1063" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HeeZwv-yL8jEn3bUjrMX-35" edge="1" parent="1" source="HeeZwv-yL8jEn3bUjrMX-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="HeeZwv-yL8jEn3bUjrMX-1" value="Booking confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="280" y="1115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

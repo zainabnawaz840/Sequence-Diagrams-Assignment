@@ -1,0 +1,194 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="fQ-Vzw_4utvDSZb5uOEG">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="It3XcjYulrEbXel1GHHK-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="User" vertex="1">
+          <mxGeometry height="1250" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ATM Machine" vertex="1">
+          <mxGeometry height="1250" width="150" x="330" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-3" parent="It3XcjYulrEbXel1GHHK-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="1038" width="10" x="70" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Authentication Service" vertex="1">
+          <mxGeometry height="1250" width="179" x="565" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-5" parent="It3XcjYulrEbXel1GHHK-4" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="156" width="10" x="84" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Bank Database" vertex="1">
+          <mxGeometry height="1250" width="150" x="807" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-7" parent="It3XcjYulrEbXel1GHHK-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="70" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-8" parent="It3XcjYulrEbXel1GHHK-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-9" parent="It3XcjYulrEbXel1GHHK-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="829" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Cash Dispenser" vertex="1">
+          <mxGeometry height="1250" width="150" x="1007" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-11" parent="It3XcjYulrEbXel1GHHK-10" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Receipt Printer" vertex="1">
+          <mxGeometry height="1250" width="150" x="1207" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-13" parent="It3XcjYulrEbXel1GHHK-12" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="933" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-14" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Notification Service" vertex="1">
+          <mxGeometry height="1250" width="157" x="1407" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-15" parent="1" style="shape=umlFrame;dashed=1;pointerEvents=0;dropTarget=0;strokeColor=#B3B3B3;height=20;width=30;fillColor=light-dark(#eeeeee,#1f2020);fontColor=light-dark(#333333,#cccccc);" value="alt" vertex="1">
+          <mxGeometry height="508" width="1213" x="84" y="667" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-16" parent="It3XcjYulrEbXel1GHHK-15" style="text;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;" value="[Sufficient funds available]" vertex="1">
+          <mxGeometry height="20" width="1183" x="30" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-17" parent="It3XcjYulrEbXel1GHHK-15" style="shape=line;dashed=1;whiteSpace=wrap;verticalAlign=top;labelPosition=center;verticalLabelPosition=middle;align=center;strokeColor=#B3B3B3;" value="[Insufficient funds]" vertex="1">
+          <mxGeometry height="4" width="1213" y="415" as="geometry" />
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-18" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-3" value="Insert ATM card">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="259" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-19" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-1" value="Request PIN">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-20" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-3" value="Enter PIN">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-21" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-5" value="Verify PIN">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-22" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-7" value="Check PIN in database">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="779" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-23" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-5" value="PIN valid">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-24" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-3" value="Authentication successful">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="541" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-25" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-1" value="Access granted">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-26" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-3" value="Select withdrawal &amp; enter amount">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="257" y="543" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-27" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-8" value="Check account balance">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-28" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-8" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-3" value="Balance available">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="647" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-29" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-11" value="Dispense cash">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="754" y="745" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-30" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-11" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-1" value="Cash dispensed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="598" y="797" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-31" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-9" value="Update account balance">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="654" y="849" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-32" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-3" value="Balance updated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="901" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-33" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="It3XcjYulrEbXel1GHHK-13" value="Print receipt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="854" y="953" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-34" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-13" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-1" value="Receipt printed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="698" y="1005" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-35" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-1" value="Transaction successful">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1057" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="It3XcjYulrEbXel1GHHK-36" edge="1" parent="1" source="It3XcjYulrEbXel1GHHK-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="It3XcjYulrEbXel1GHHK-1" value="Insufficient balance message">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="1155" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

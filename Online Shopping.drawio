@@ -1,0 +1,175 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="V-1IXHuOBlcQOo55iVhf">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Customer" vertex="1">
+          <mxGeometry height="1096" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Online Shopping Platform" vertex="1">
+          <mxGeometry height="1096" width="203" x="251" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-3" parent="RlLHlJ-IftBfmOaTWV5e-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="62" width="10" x="96" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-4" parent="RlLHlJ-IftBfmOaTWV5e-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="166" width="10" x="96" y="211" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-5" parent="RlLHlJ-IftBfmOaTWV5e-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="582" width="10" x="96" y="419" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Cart" vertex="1">
+          <mxGeometry height="1096" width="150" x="504" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-7" parent="RlLHlJ-IftBfmOaTWV5e-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Checkout" vertex="1">
+          <mxGeometry height="1096" width="150" x="704" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-9" parent="RlLHlJ-IftBfmOaTWV5e-8" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="468" width="10" x="70" y="471" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Payment Gateway" vertex="1">
+          <mxGeometry height="1096" width="150" x="904" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-11" parent="RlLHlJ-IftBfmOaTWV5e-10" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="70" y="731" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Order System" vertex="1">
+          <mxGeometry height="1096" width="150" x="1104" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-13" parent="RlLHlJ-IftBfmOaTWV5e-12" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="70" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-14" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-3" value="Browse products">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="232" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-15" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-1" value="Display product list">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="233" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-16" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-4" value="Select items">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="232" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-17" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-7" value="Add items to cart">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="476" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-18" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-4" value="Cart updated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="477" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-19" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-1" value="Show updated cart">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="233" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-20" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-5" value="Proceed to checkout">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="232" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-21" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-9" value="Request checkout process">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="576" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-22" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-1" value="Request shipping &amp; payment details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="446" y="543" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-23" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-9" value="Enter shipping &amp; payment details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="443" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-24" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-1" value="Show order summary">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="446" y="647" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-25" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-9" value="Confirm order &amp; make payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="443" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-26" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-11" value="Process payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="889" y="751" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-27" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-9" value="Payment success">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-28" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-13" value="Create order">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="989" y="855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-29" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-12" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-9" value="Order created">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="990" y="907" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-30" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-5" value="Order confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="577" y="959" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="RlLHlJ-IftBfmOaTWV5e-31" edge="1" parent="1" source="RlLHlJ-IftBfmOaTWV5e-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="RlLHlJ-IftBfmOaTWV5e-1" value="Order confirmed &amp; receipt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="233" y="1011" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,161 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="gEyWP2nKy1G-bJyCspZc">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Driver" vertex="1">
+          <mxGeometry height="992" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Parking Management System" vertex="1">
+          <mxGeometry height="992" width="225" x="285" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-3" parent="YtrumcMJTjYGsdp5xdGa-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="166" width="10" x="107" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-4" parent="YtrumcMJTjYGsdp5xdGa-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="582" width="10" x="107" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Parking Database" vertex="1">
+          <mxGeometry height="992" width="150" x="572" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-6" parent="YtrumcMJTjYGsdp5xdGa-5" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-7" parent="YtrumcMJTjYGsdp5xdGa-5" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="32" width="10" x="70" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Reservation Service" vertex="1">
+          <mxGeometry height="992" width="156" x="772" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-9" parent="YtrumcMJTjYGsdp5xdGa-8" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="364" width="10" x="73" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Slot Allocation Service" vertex="1">
+          <mxGeometry height="992" width="176" x="978" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-11" parent="YtrumcMJTjYGsdp5xdGa-10" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="146" width="10" x="83" y="523" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Notification Service" vertex="1">
+          <mxGeometry height="992" width="157" x="1204" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-13" parent="YtrumcMJTjYGsdp5xdGa-12" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="74" y="783" as="geometry" />
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-14" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-3" value="Check available parking slots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-15" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-6" value="Request available slots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="533" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-16" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-6" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-3" value="Available parking options">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="534" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-17" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-1" value="Display available parking options">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="256" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-18" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-4" value="Select parking slot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-19" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-9" value="Create reservation request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="634" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-20" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-1" value="Show reservation details">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="482" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-21" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-9" value="Confirm reservation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="479" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-22" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-11" value="Allocate parking slot">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="969" y="543" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-23" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-11" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-7" value="Update slot status">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="866" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-24" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-11" value="Slot allocated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="865" y="647" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-25" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-10" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-9" value="Allocation successful">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="970" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-26" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-4" value="Reservation completed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="635" y="751" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-27" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-13" value="Send booking confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-28" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-13" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-1" value="Parking booking confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="698" y="855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="YtrumcMJTjYGsdp5xdGa-29" edge="1" parent="1" source="YtrumcMJTjYGsdp5xdGa-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="YtrumcMJTjYGsdp5xdGa-1" value="Reservation successful">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="256" y="907" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

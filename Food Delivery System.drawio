@@ -1,0 +1,241 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="XjYkHGKTJx5SBR9yzI74">
+    <mxGraphModel dx="774" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="GVRVssKdG4x0QTAu6aua-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="User" vertex="1">
+          <mxGeometry height="1408" width="35" x="20" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Food Delivery System" vertex="1">
+          <mxGeometry height="1408" width="172" x="304" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-3" parent="GVRVssKdG4x0QTAu6aua-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="166" width="10" x="81" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-4" parent="GVRVssKdG4x0QTAu6aua-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="166" width="10" x="81" y="315" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-5" parent="GVRVssKdG4x0QTAu6aua-2" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="790" width="10" x="81" y="523" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Restaurant Database" vertex="1">
+          <mxGeometry height="1408" width="165" x="597" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-7" parent="GVRVssKdG4x0QTAu6aua-6" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="77" y="159" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Cart Service" vertex="1">
+          <mxGeometry height="1408" width="150" x="812" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-9" parent="GVRVssKdG4x0QTAu6aua-8" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="367" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-10" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Payment Gateway" vertex="1">
+          <mxGeometry height="1408" width="150" x="1012" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-11" parent="GVRVssKdG4x0QTAu6aua-10" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="575" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-12" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Restaurant" vertex="1">
+          <mxGeometry height="1408" width="150" x="1212" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-13" parent="GVRVssKdG4x0QTAu6aua-12" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="70" y="679" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-14" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Delivery Rider Service" vertex="1">
+          <mxGeometry height="1408" width="172" x="1412" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-15" parent="GVRVssKdG4x0QTAu6aua-14" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="156" width="10" x="81" y="783" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-16" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Rider" vertex="1">
+          <mxGeometry height="1408" width="150" x="1645" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-17" parent="GVRVssKdG4x0QTAu6aua-16" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="42" width="10" x="70" y="835" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-18" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Order Tracking System" vertex="1">
+          <mxGeometry height="1408" width="178" x="1845" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-19" parent="GVRVssKdG4x0QTAu6aua-18" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="156" width="10" x="84" y="991" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-20" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Notification Service" vertex="1">
+          <mxGeometry height="1408" width="157" x="2073" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-21" parent="GVRVssKdG4x0QTAu6aua-20" style="points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="" vertex="1">
+          <mxGeometry height="52" width="10" x="73" y="1199" as="geometry" />
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-22" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-3" value="Browse restaurants &amp; menus">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="251" y="127" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-23" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-7" value="Request restaurant &amp; menu list">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="545" y="179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-24" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-7" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-3" value="Restaurant &amp; menu data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="546" y="231" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-25" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-3" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-1" value="Display restaurants &amp; menus">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="252" y="283" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-26" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-4" value="Select food items">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="251" y="335" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-27" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-9" value="Add items to cart">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="649" y="387" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-28" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-9" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-4" value="Cart updated">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="439" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-29" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-4" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-1" value="Show updated cart">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="252" y="491" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-30" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-1" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-5" value="Confirm order &amp; make payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="251" y="543" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-31" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-11" value="Process payment">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="749" y="595" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-32" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-11" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-5" value="Payment successful">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="647" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-33" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-13" value="Send food order">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="849" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-34" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-13" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-5" value="Order accepted">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="751" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-35" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-15" value="Assign delivery rider">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="954" y="803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-36" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-15" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-17" value="Send delivery request">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1619" y="855" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-37" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-16" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-15" value="Accept delivery">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1620" y="907" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-38" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-15" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-5" value="Rider assigned">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="955" y="959" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-39" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-19" value="Start order tracking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1172" y="1011" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-40" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-19" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-1" value="Show live order tracking">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1024" y="1063" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-41" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-19" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-16" value="Delivery navigation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1836" y="1115" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-42" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-19" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-5" value="Order delivered">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1173" y="1167" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-43" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-21" value="Send delivery confirmation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1281" y="1219" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-44" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-21" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-1" value="Order delivered message">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1133" y="1271" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="GVRVssKdG4x0QTAu6aua-45" edge="1" parent="1" source="GVRVssKdG4x0QTAu6aua-5" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" target="GVRVssKdG4x0QTAu6aua-1" value="Order completed">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="252" y="1323" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
